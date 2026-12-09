@@ -20,7 +20,7 @@ public class LoginPage {
 	@FindBy(linkText="Log in")
 	WebElement LoginLink;
 	
-	@FindBy(name="user_login")
+	@FindBy(name="email")
 	WebElement UserName;
 	
 	@FindBy(id="password")
